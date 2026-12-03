@@ -574,6 +574,7 @@ pages[("contact.html", 0, "contact")] = page(
         <p style="margin-top:12px"><a href="mailto:info@lstrading.co.za">info@lstrading.co.za</a></p>
         <p style="margin-top:8px"><a href="tel:+27728953084">Lonwabo Semane · 072 895 3084</a></p>
         <p style="margin-top:8px"><a href="tel:+27731379143">Somthemba Makinana · 073 137 9143</a></p>
+        <p style="margin-top:8px"><a href="https://wa.me/27724994013" target="_blank" rel="noopener">WhatsApp · 072 499 4013</a></p>
         <p style="margin-top:8px">Johannesburg, South Africa · SA and SADC</p>
       </article>
       <p><a class="btn line" href="quote.html">Go to the quote form</a></p>
