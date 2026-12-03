@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="en-ZA">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Get a quote — LS Trading Group</title>
+  <meta name="description" content="Request a logistics quote from LS Trading Group. The team replies within one business day.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="index.html">
+      <span class="mark">LS</span>
+      <span>
+        <span class="brand-name">LS Trading Group</span>
+        <span class="brand-sub">Supply chain</span>
+      </span>
+    </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+      <span></span>
+      <span class="visually-hidden">Menu</span>
+    </button>
+    <nav class="nav" id="site-nav" aria-label="Primary">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <details class="nav-drop">
+          <summary>Services</summary>
+          <div class="nav-panel">
+            <a href="services.html">All services</a>
+            <a href="customs-clearing.html">Customs clearing</a>
+            <a href="freight-forwarding.html">Freight forwarding</a>
+            <a href="road-transport.html">Road transport</a>
+            <a href="project-logistics.html">Project logistics</a>
+            <a href="marine-insurance.html">Marine & GIT insurance</a>
+            <a href="value-added.html">Value added services</a>
+          </div>
+        </details>
+        <a href="team.html">Team</a>
+        <a href="contact.html">Contact</a>
+      <a class="btn" href="quote.html">Get a quote</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+
+<section class="page-hero">
+  <div class="wrap">
+    <p class="crumbs"><a href="index.html">Home</a> / Quote</p>
+    <p class="eyebrow">Free quote</p>
+    <h1>Tell us what has to move</h1>
+    <p class="lede">The form opens an email to the team. You get a proposal scoped to the cargo and the route, within one business day, with no obligation.</p>
+  </div>
+</section>
+<section class="section" style="padding-top:8px">
+  <div class="wrap split">
+    <form data-mail data-subject="Logistics quote request">
+      <fieldset>
+        <legend>Services</legend>
+        <div class="checks">
+          <label><input type="checkbox" name="Services" value="Customs clearing"> Customs clearing</label>
+          <label><input type="checkbox" name="Services" value="Freight forwarding"> Freight forwarding</label>
+          <label><input type="checkbox" name="Services" value="Road transport"> Road transport</label>
+          <label><input type="checkbox" name="Services" value="Project logistics"> Project logistics</label>
+          <label><input type="checkbox" name="Services" value="Marine and GIT insurance"> Marine and GIT insurance</label>
+          <label><input type="checkbox" name="Services" value="Value added"> Value added services</label>
+        </div>
+      </fieldset>
+      <fieldset>
+        <legend>Shipment</legend>
+        <div class="form-row">
+          <label>Origin <input name="Origin" required></label>
+          <label>Destination <input name="Destination" required></label>
+        </div>
+        <div class="form-row">
+          <label>Freight type
+            <select name="Freight type">
+              <option>Not sure yet</option>
+              <option>Full container load (FCL)</option>
+              <option>Less than container load (LCL)</option>
+              <option>Air freight</option>
+              <option>Break bulk</option>
+              <option>Project cargo</option>
+              <option>Hazardous goods</option>
+              <option>Road only</option>
+            </select>
+          </label>
+          <label>Weight or volume <input name="Weight or volume" placeholder="e.g. 12 tonnes or 1 x 40ft"></label>
+        </div>
+        <label>Cargo description <textarea name="Cargo description" required></textarea></label>
+      </fieldset>
+      <fieldset>
+        <legend>Contact</legend>
+        <div class="form-row">
+          <label>Full name <input name="Name" required autocomplete="name"></label>
+          <label>Company <input name="Company" autocomplete="organization"></label>
+        </div>
+        <div class="form-row">
+          <label>Email <input type="email" name="Email" required autocomplete="email"></label>
+          <label>Phone <input type="tel" name="Phone" required autocomplete="tel"></label>
+        </div>
+        <button class="btn" type="submit">Open email draft</button>
+      </fieldset>
+    </form>
+    <div>
+      <div class="notice" hidden>
+        <h2>Email draft</h2>
+        <p>Your email app should open with this request addressed to info@lstrading.co.za. If it does not, copy the details below and send them to that address.</p>
+        <pre style="white-space:pre-wrap"></pre>
+      </div>
+      <div class="stack">
+        <article class="panel"><h3>One business day</h3><p>Quote requests are answered within one business day.</p></article>
+        <article class="panel"><h3>Specific to the cargo</h3><p>Pricing follows the commodity, the mode and the lane. There is no generic rate card on this form.</p></article>
+        <article class="panel"><h3>No obligation</h3><p>A quote does not commit you to the move.</p></article>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <p class="footer-brand">LS Trading Group</p>
+      <p>Precision logistics and supply chain solutions across South Africa and the SADC region.</p>
+    </div>
+    <div>
+      <h2>Services</h2>
+      <ul>
+          <li><a href="customs-clearing.html">Customs clearing</a></li>
+          <li><a href="freight-forwarding.html">Freight forwarding</a></li>
+          <li><a href="road-transport.html">Road transport</a></li>
+          <li><a href="project-logistics.html">Project logistics</a></li>
+          <li><a href="marine-insurance.html">Marine & GIT insurance</a></li>
+          <li><a href="value-added.html">Value added services</a></li>
+      </ul>
+    </div>
+    <div>
+      <h2>Company</h2>
+      <ul>
+        <li><a href="about.html">About</a></li>
+        <li><a href="team.html">Team</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="quote.html">Get a quote</a></li>
+      </ul>
+    </div>
+    <div>
+      <h2>Contact</h2>
+      <ul>
+        <li><a href="mailto:info@lstrading.co.za">info@lstrading.co.za</a></li>
+        <li>Lonwabo Semane<br><a href="tel:+27728953084">072 895 3084</a></li>
+        <li>Somthemba Makinana<br><a href="tel:+27731379143">073 137 9143</a></li>
+        <li>Johannesburg, South Africa</li>
+        <li>Mon–Fri, 08:00–17:00</li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap legal">
+    <span>© 2026 LS Trading Group</span>
+    <span>Level 1 B-BBEE · 100% black owned</span>
+  </div>
+</footer>
+<script src="js/main.js"></script>
+</body>
+</html>
