@@ -4,7 +4,6 @@ import { experiences, slogan } from "../data.js";
 
 const paths = [
   ["/places", "Places", "Museums, memorials and the nature reserve."],
-  ["/about", "About", "How a visit with L & S Tours is arranged."],
   ["/contact", "Contact", "Tell us the date, the group and what you want to see."],
 ];
 

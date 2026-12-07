@@ -5,7 +5,6 @@ import { slogan, whatsappLink } from "../data.js";
 const navigation = [
   ["/#experiences", "Experiences"],
   ["/places", "Places to explore"],
-  ["/about", "About"],
   ["/contact", "Contact"],
 ];
 
