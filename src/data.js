@@ -35,7 +35,7 @@ export const places = [
     kind: "Railway heritage",
     tag: "Heritage",
     desc: "Explore railway heritage centred on the historic station built in 1875.",
-    img: "",
+    img: "https://images.unsplash.com/photo-1474487548417-781cb71495f3?auto=format&fit=crop&w=1000&q=85",
   },
   {
     name: "Langa Memorial & Heritage Area",
