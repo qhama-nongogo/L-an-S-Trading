@@ -1,11 +1,11 @@
 import React from "react";
 import { Link } from "react-router-dom";
-import { slogan } from "../data.js";
+import { experiences, slogan } from "../data.js";
 
 const paths = [
-  ["/experiences", "Experiences", "Heritage, motoring and the outdoors."],
   ["/places", "Places", "Museums, memorials and the nature reserve."],
   ["/about", "About", "How a visit with L & S Tours is arranged."],
+  ["/contact", "Contact", "Tell us the date, the group and what you want to see."],
 ];
 
 export default function Home() {
@@ -26,9 +26,9 @@ export default function Home() {
             Tell us what interests you and let&apos;s start planning your visit.
           </p>
             <span className="hero-actions">
-              <Link className="btn gold" to="/experiences">
+              <a className="btn gold" href="#experiences">
                 Explore experiences <b>→</b>
-              </Link>
+              </a>
               <Link className="plain" to="/contact">
                 Contact the tour operator ↗
               </Link>
@@ -56,6 +56,34 @@ export default function Home() {
                 <h3>{title}</h3>
                 <p>{text}</p>
               </Link>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section className="band" id="experiences">
+        <div className="wrap band-inner">
+          <label>02 / FIND YOUR KIND OF JOURNEY</label>
+          <h2>
+            Experiences to <i>remember.</i>
+          </h2>
+          <p className="section-copy">
+            Start with what interests you. Each interest has its own enquiry, so you
+            can tell the operator exactly what you want to explore.
+          </p>
+          <div className="tiles">
+            {experiences.map(([title, description, image]) => (
+              <article className="tile" key={title}>
+                <img src={image} alt="" />
+                <div>
+                  <small>TOUR INTEREST</small>
+                  <h3>{title}</h3>
+                  <p>{description}</p>
+                  <Link to={`/contact?interest=${encodeURIComponent(title)}`}>
+                    Enquire about this ↗
+                  </Link>
+                </div>
+              </article>
             ))}
           </div>
         </div>

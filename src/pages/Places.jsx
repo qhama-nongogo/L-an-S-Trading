@@ -19,9 +19,11 @@ export default function Places() {
         <div className="places-grid">
           {places.map((place) => (
             <article className="place" key={place.name}>
-              <div className="photo">
-                <img src={place.img} alt={place.name} loading="lazy" />
-              </div>
+              {place.img ? (
+                <div className="photo">
+                  <img src={place.img} alt={place.name} />
+                </div>
+              ) : null}
               <small>
                 {place.tag} · {place.kind}
               </small>

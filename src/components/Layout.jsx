@@ -1,9 +1,9 @@
-import React, { useState } from "react";
-import { Link, NavLink, Outlet } from "react-router-dom";
+import React, { useEffect, useState } from "react";
+import { Link, NavLink, Outlet, useLocation } from "react-router-dom";
 import { slogan, whatsappLink } from "../data.js";
 
 const navigation = [
-  ["/experiences", "Experiences"],
+  ["/#experiences", "Experiences"],
   ["/places", "Places to explore"],
   ["/about", "About"],
   ["/contact", "Contact"],
@@ -11,6 +11,13 @@ const navigation = [
 
 export default function Layout() {
   const [menuOpen, setMenuOpen] = useState(false);
+  const location = useLocation();
+
+  useEffect(() => {
+    if (!location.hash) return;
+    const section = document.getElementById(location.hash.slice(1));
+    if (section) section.scrollIntoView({ behavior: "smooth" });
+  }, [location]);
 
   return (
     <>
@@ -32,11 +39,17 @@ export default function Layout() {
           {menuOpen ? "×" : "☰"}
         </button>
         <nav className={menuOpen ? "nav show" : "nav"} aria-label="Main navigation">
-          {navigation.map(([to, label]) => (
-            <NavLink key={to} to={to} onClick={() => setMenuOpen(false)}>
-              {label}
-            </NavLink>
-          ))}
+          {navigation.map(([to, label]) =>
+            to.startsWith("/#") ? (
+              <a key={to} href={to} onClick={() => setMenuOpen(false)}>
+                {label}
+              </a>
+            ) : (
+              <NavLink key={to} to={to} onClick={() => setMenuOpen(false)}>
+                {label}
+              </NavLink>
+            ),
+          )}
         </nav>
       </header>
 

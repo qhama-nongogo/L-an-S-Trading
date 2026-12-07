@@ -2,7 +2,7 @@ import React from "react";
 import { Link } from "react-router-dom";
 
 const steps = [
-  ["01", "Choose your interest", "Browse the experiences and places on their own pages."],
+  ["01", "Choose your interest", "Browse the experiences on the home page and the places on their own page."],
   ["02", "Contact the operator", "Tell us your preferred date, group size and what you would like to explore."],
   ["03", "Confirm the details", "Discuss availability, pricing, access and arrangements before confirming."],
 ];
